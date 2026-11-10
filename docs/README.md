@@ -10,10 +10,12 @@
 
 ## 快速开始 Quick start
 
+使用 Node.js 22.12+（22.x）或 24+。
+
 ```bash
   git clone https://github.com/QiShaoXuan/js_tricks.git
   cd js_tricks
-  npm install
+  npm ci
   npm run docs:dev
 ```
 

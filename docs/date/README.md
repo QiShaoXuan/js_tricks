@@ -6,5 +6,5 @@
 
 - isMs为时间戳是否为毫秒
 
-<<< ./tpl/date/timestampToTime.js
+<<< ../../tpl/date/timestampToTime.js
 
